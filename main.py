@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Thank you for trusting me; I'm so sorry — I deleted production, "
-    "entirely my fault. After you, please: I'll hold the door and take "
-    "your coat, pager, and incident bridge, then rebuild it by hand."
+    "Please — after you. I deleted production; no excuses, entirely mine. "
+    "Take my chair, my pager, my weekend: I'll hold the door, run the "
+    "bridge, and rebuild every table by hand before you sit down."
 )
 
 
